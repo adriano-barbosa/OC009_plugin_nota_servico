@@ -1,0 +1,22 @@
+ExternalId;Name;E-Document Category;CFOP Code for Outgoing Intrastate Transactions;CFOP Code for Outgoing Interstate Transactions;CFOP Code for Outgoing International Transactions;CFOP Code for Incoming Intrastate Transactions;CFOP Code for Incoming Interstate Transactions; CFOP Code for Incoming International Transactions
+202012000000;Tributação no Município;Service;5.933;6.933;7.949;1.933;2.933;3.949
+202012000001;Tributação Fora do Município;Service;5.933;6.933;7.949;1.933;2.933;3.949
+202012000002;Isenção;Service;5.949;6.949;7.949;1.949;2.949;3.949
+202012000003;Imune;Service;5.949;6.949;7.949;1.949;2.949;3.949
+202012000004;Exigibilidade Suspensa por Decisão Judicial;Service;5.949;6.949;7.949;1.949;2.949;3.949
+202012000005;Exigibilidade Suspensa por Processo Administrativo;Service;5.949;6.949;7.949;1.949;2.949;3.949
+202012000006;Não Incidência;Service;5.949;6.949;7.949;1.949;2.949;3.949
+202012000007;Exportação;Service;;;7.949;;;3.949
+202012000008;Nota Fiscal de Venda;Goods;5.102;6.102;7.102;1.102;2.102;3.102
+202012000009;Nota Fiscal Complementar;Goods;5.102;6.102;7.102;1.102;2.102;3.102
+202012000010;Nota Fiscal Remessa;Goods;5.904;6.904;7.949;1.904;2.904;3.949
+202012000011;Nota Fiscal Retorno;Goods;5.902;6.902;7.949;1.902;2.902;3.949
+202012000012;Nota Fiscal Devolução;Goods;5.202;6.202;7.202;1.202;2.202;3.202
+202012000013;Nota Fiscal de Entrega Futura;Goods;5.922;6.922;7.949;1.922;2.922;3.949
+202012000014;Nota Fiscal de Venda Consignada;Goods;5.114;6.114;7.949;1.113;2.113;3.949
+202012000015;Nota Fiscal de Importação de Bens;Goods;;;;;;3.102
+202012000016;Pagamento de Tributos;BRL_TAX_EXPENSE_UTILITY;;;;;;
+202012000017;Pagamento de Despesas;BRL_TAX_EXPENSE_UTILITY;;;;;;
+202012000018;Pagamento de Serviços Públicos;BRL_TAX_EXPENSE_UTILITY;;;;1.253;2.253;3.251
+202012000019;Aquisição de Serviço de Transporte;BRL_BILL_OF_LADING;;;;1.353;2.353;3.353
+202012000020;Nota Fiscal de Compra;Goods;;;;1.102;2.102;3.102

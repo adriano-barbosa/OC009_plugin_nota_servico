@@ -1,0 +1,201 @@
+externalid;name;parent;custrecord_lfb_secsrc_l_layout_section;custrecord_lfb_secsrc_t_code;custrecord_lfb_secsrc_ta_description;custrecord_lfb_secsrc_n_seq_number;custrecord_lfb_secsrc_l_type;custrecord_lfb_secsrc_t_id_source;custrecord_lfb_secsrc_lt_suiteql_query;custrecord_lfb_secsrc_t_group_key_field;custrecord_lfb_secsrc_t_parent_field_key;custrecord_lfb_secsrc_t_row_key_field;custrecord_lfb_secsrc_t_row_incl_field
+brl_c400d_itau_file_header_0;Registro Header de Arquivo - Conteúdo 0;;brl_c400d_itau_file_header;0;;1;lfb_section_source_type_data;;"select top 1
+CONCAT(custrecord_brl_bnkginf_t_branch_num, custrecord_brl_bnkginf_t_branch_check_dg) as branchcode,
+custrecord_brl_bnkginf_t_acc_num as accountnumber,
+custrecord_brl_bnkginf_t_acc_check_dg as accountcheckingdigit,
+subsidiary.name as subsidiaryname,
+TO_CHAR(CURRENT_DATE, 'DDMMYY') as filegenerationdate
+from customrecord_brl_banking_info (nolock) as bankinginfo
+inner join subsidiary (nolock) on subsidiary.id = bankinginfo.custrecord_brl_bnkginf_l_subsidiary
+where bankinginfo.id = '{bankingInformationId}'";;;;
+brl_c400d_itau_file_details_1;Registro Detalhe Obrigatório - Conteúdo 1;;brl_c400d_itau_file_details;1;;1;lfb_section_source_type_data;customsearch_brl_cnab400_dlvr_file;;;;billingDocumentIdentification;
+brl_c400d_itau_file_details_2;Registro Detalhe Opcional - Complemento Detalhe para Multa - Conteúdo 2;brl_c400d_itau_file_details_1;brl_c400d_itau_file_details;2;;2;lfb_section_source_type_data;;;;billingDocumentIdentification;;
+brl_c400d_itau_file_trailer_9;Registro Trailer de Arquivo - Conteúdo 9;;brl_c400d_itau_file_trailer;9;;1;lfb_section_source_type_header_trailer;;;;;;
+brl_c400r_itau_file_details_1;Registro Detalhe Obrigatório - Conteúdo 1;;brl_c400r_itau_file_details;1;;1;lfb_section_source_type_data;;;;;;
+brl_c400d_bradesco_file_header_0;Registro Header de Arquivo - Conteúdo 0;;brl_c400d_bradesco_file_header;0;;1;lfb_section_source_type_data;;"select top 1
+CONCAT(custrecord_brl_bnkginf_t_branch_num, custrecord_brl_bnkginf_t_branch_check_dg) as branchcode,
+custrecord_brl_bnkginf_t_acc_num as accountnumber,
+custrecord_brl_bnkginf_t_acc_check_dg as accountcheckingdigit,
+custrecord_brl_bnkginf_t_agrmt_num_c400 AS agreementnumber,
+TO_CHAR(custrecord_brl_bnkginf_i_curr_d_file_num) AS currentdeliveryfile,
+subsidiary.name as subsidiaryname,
+TO_CHAR(CURRENT_DATE, 'DDMMYY') as filegenerationdate
+from customrecord_brl_banking_info (nolock) as bankinginfo
+inner join subsidiary (nolock) on subsidiary.id = bankinginfo.custrecord_brl_bnkginf_l_subsidiary
+where bankinginfo.id = '{bankingInformationId}'";;;;
+brl_c400d_bradesco_file_details_1;Registro Detalhe Obrigatório - Conteúdo 1;;brl_c400d_bradesco_file_details;1;;1;lfb_section_source_type_data;customsearch_brl_cnab400_dlvr_file;;;;billingDocumentIdentification;
+brl_c400d_bradesco_file_trailer_9;Registro Trailer de Arquivo - Conteúdo 9;;brl_c400d_bradesco_file_trailer;9;;1;lfb_section_source_type_header_trailer;;;;;;
+brl_c240d_itau_file_header_0;Registro Header de Arquivo - Conteúdo 0;;brl_c240d_itau_file_header;0;;1;lfb_section_source_type_data;;"select top 1
+subsidiary.custrecord_brl_subsd_t_fed_tx_reg as federaltaxregistration,
+custrecord_brl_bnkginf_t_branch_num as branchcode,
+custrecord_brl_bnkginf_t_acc_num as accountnumber,
+custrecord_brl_bnkginf_t_acc_check_dg as accountcheckingdigit,
+subsidiary.name as subsidiaryname,
+TO_CHAR(CURRENT_DATE, 'DDMMYYYY') as filegenerationdate,
+TO_CHAR(CURRENT_DATE, 'HH24MMSS') as filegenerationtime
+from customrecord_brl_banking_info (nolock) as bankinginfo
+inner join subsidiary (nolock) on subsidiary.id = bankinginfo.custrecord_brl_bnkginf_l_subsidiary
+where bankinginfo.id = '{bankingInformationId}'";;;;
+brl_c240d_itau_batch_header_1a;Registro Header de Lote - Conteúdo 1 - Segmento A;;brl_c240d_itau_file_details_a;1A;;1;lfb_section_source_type_data;customsearch_brl_cnab240_dlvr_file;;batchHeaderACode;;batchHeaderAKey;
+brl_c240d_itau_file_details_a;Registro Detalhe Obrigatório - Conteúdo A;brl_c240d_itau_batch_header_1a;brl_c240d_itau_file_details_a;A;;2;lfb_section_source_type_data;;;;batchHeaderAKey;installmentKey;
+brl_c240d_itau_file_details_b_trf;Registro Detalhe Opcional - Conteúdo B - Transferência;brl_c240d_itau_file_details_a;brl_c240d_itau_file_details_a;BTRF;;3;lfb_section_source_type_data;;;;installmentKey;;isBankTransfer
+brl_c240d_itau_file_details_b_pix;Registro Detalhe Opcional - Conteúdo B - PIX;brl_c240d_itau_file_details_a;brl_c240d_itau_file_details_a;BPIX;;4;lfb_section_source_type_data;;;;installmentKey;;isPixTransfer
+brl_c240d_itau_batch_trailer_5a;Registro Trailer de Lote - Conteúdo 5 - Segmento A;brl_c240d_itau_batch_header_1a;brl_c240d_itau_file_details_a;5A;;5;lfb_section_source_type_data;;;batchHeaderACode;batchHeaderAKey;;
+brl_c240d_itau_batch_header_1j;Registro Header de Lote - Conteúdo 1 - Segmento J;;brl_c240d_itau_file_details_j;1J;;1;lfb_section_source_type_data;customsearch_brl_cnab240_dlvr_file;;batchHeaderJCode;;batchHeaderJKey;
+brl_c240d_itau_file_details_j;Registro Detalhe Obrigatório - Conteúdo J;brl_c240d_itau_batch_header_1j;brl_c240d_itau_file_details_j;J;;2;lfb_section_source_type_data;;;;batchHeaderJKey;installmentKey;
+brl_c240d_itau_file_details_j52_bslp;Registro Detalhe Opcional - Conteúdo J52 - Boletos;brl_c240d_itau_file_details_j;brl_c240d_itau_file_details_j;J52BSLP;;3;lfb_section_source_type_data;;;;installmentKey;;isBankSlip
+brl_c240d_itau_file_details_j52_qrcd;Registro Detalhe Opcional - Conteúdo J52 - QR Code;brl_c240d_itau_file_details_j;brl_c240d_itau_file_details_j;J52QRCD;;4;lfb_section_source_type_data;;;;installmentKey;;isQrCode
+brl_c240d_itau_batch_trailer_5j;Registro Trailer de Lote - Conteúdo 5 - Segmento J;brl_c240d_itau_batch_header_1j;brl_c240d_itau_file_details_j;5J;;5;lfb_section_source_type_data;;;batchHeaderJCode;batchHeaderJKey;;
+brl_c240d_itau_batch_header_1o;Registro Header de Lote - Conteúdo 1 - Segmento O;;brl_c240d_itau_file_details_o;1O;;1;lfb_section_source_type_data;customsearch_brl_cnab240_dlvr_file;;batchHeaderOCode;;batchHeaderOKey;
+brl_c240d_itau_file_details_o;Registro Detalhe Obrigatório - Conteúdo O;brl_c240d_itau_batch_header_1o;brl_c240d_itau_file_details_o;O;;2;lfb_section_source_type_data;;;;batchHeaderOKey;installmentKey;
+brl_c240d_itau_batch_trailer_5o;Registro Trailer de Lote - Conteúdo 5 - Segmento O;brl_c240d_itau_batch_header_1o;brl_c240d_itau_file_details_o;5O;;3;lfb_section_source_type_data;;;batchHeaderOCode;batchHeaderOKey;;
+brl_c240d_itau_file_trailer_9;Registro Trailer de Arquivo - Conteúdo 9;;brl_c240d_itau_file_trailer;9;;1;lfb_section_source_type_header_trailer;;;;;;
+brl_c240r_itau_file_details_a;Registro Detalhe Obrigatório - Conteúdo A;;brl_c240r_itau_file_details_a;A;;1;lfb_section_source_type_data;;;;;;
+brl_c240r_itau_file_details_j;Registro Detalhe Obrigatório - Conteúdo J;;brl_c240r_itau_file_details_j;J;;1;lfb_section_source_type_data;;;;;;
+brl_c240r_itau_file_details_o;Registro Detalhe Obrigatório - Conteúdo O;;brl_c240r_itau_file_details_o;O;;1;lfb_section_source_type_data;;;;;;
+brl_c400d_santander_file_header_0;Registro Header de Arquivo - Conteúdo 0;;brl_c400d_santander_file_header;0;;1;lfb_section_source_type_data;;"select top 1
+CONCAT(custrecord_brl_bnkginf_t_branch_num, custrecord_brl_bnkginf_t_branch_check_dg) as branchcode,
+custrecord_brl_bnkginf_t_acc_num as accountnumber,
+custrecord_brl_bnkginf_t_acc_check_dg as accountcheckingdigit,
+custrecord_brl_bnkginf_t_agrmt_num_c400 AS agreementnumber,
+TO_CHAR(custrecord_brl_bnkginf_i_curr_d_file_num) AS currentdeliveryfile,
+subsidiary.name as subsidiaryname,
+TO_CHAR(CURRENT_DATE, 'DDMMYY') as filegenerationdate
+from customrecord_brl_banking_info (nolock) as bankinginfo
+inner join subsidiary (nolock) on subsidiary.id = bankinginfo.custrecord_brl_bnkginf_l_subsidiary
+where bankinginfo.id = '{bankingInformationId}'";;;;
+brl_c400d_santander_file_details_1;Registro Detalhe Obrigatório - Conteúdo 1;;brl_c400d_santander_file_details;1;;2;lfb_section_source_type_data;customsearch_brl_cnab400_dlvr_file;;;;billingDocumentIdentification;
+brl_c400d_santander_file_trailer_9;Registro Trailer de Arquivo - Conteúdo 9;;brl_c400d_santander_file_trailer;9;;1;lfb_section_source_type_header_trailer;;;;;;
+brl_c400d_bb_file_header_0;Registro Header de Arquivo - Conteúdo 0;;brl_c400d_bb_file_header;0;;1;lfb_section_source_type_data;;"select top 1
+CONCAT(custrecord_brl_bnkginf_t_branch_num, custrecord_brl_bnkginf_t_branch_check_dg) as branchcode,
+custrecord_brl_bnkginf_t_acc_num as accountnumber,
+custrecord_brl_bnkginf_t_acc_check_dg as accountcheckingdigit,
+custrecord_brl_bnkginf_t_agrmt_num_c400 AS agreementnumber,
+custrecord_brl_bnkginf_t_benef_code AS convlidernumber,
+TO_CHAR(custrecord_brl_bnkginf_i_curr_d_file_num) AS currentdeliveryfile,
+subsidiary.name as subsidiaryname,
+TO_CHAR(CURRENT_DATE, 'DDMMYY') as filegenerationdate
+from customrecord_brl_banking_info (nolock) as bankinginfo
+inner join subsidiary (nolock) on subsidiary.id = bankinginfo.custrecord_brl_bnkginf_l_subsidiary
+where bankinginfo.id = '{bankingInformationId}'";;;;
+brl_c400d_bb_file_details_7;Registro Detalhe Obrigatório - Conteúdo 7;;brl_c400d_bb_file_details;7;;1;lfb_section_source_type_data;customsearch_brl_cnab400_dlvr_file;;;;billingDocumentIdentification;
+brl_c400d_bb_file_details_5;Registro Detalhe Opcional - Complemento Detalhe para Multa - Conteúdo 5;brl_c400d_bb_file_details_7;brl_c400d_bb_file_details;5;;2;lfb_section_source_type_data;;;;billingDocumentIdentification;;
+brl_c400d_bb_file_trailer_9;Registro Trailer de Arquivo - Conteúdo 9;;brl_c400d_bb_file_trailer;9;;1;lfb_section_source_type_header_trailer;;;;;;
+brl_c750d_febraban_file_header_0;Registro Header de Arquivo - Conteúdo 0;;brl_c750d_febraban_file_header;0;;1;lfb_section_source_type_data;;"select top 1
+custrecord_brl_bnkginf_t_branch_num as branchcode,
+custrecord_brl_bnkginf_t_acc_num as accountnumber,
+subsidiary.legalname as subsidiaryname,
+custrecord_brl_bnkginf_t_agrmt_num_c750 as agreementnumber,
+pixprefer.custrecord_brl_pixpref_t_pix_key as pixkey,
+case bankaccttype.scriptid when 'BANK_ACCT_TYPE_CHECKING' then 'CACC' else 'SVGS' end as accounttype,
+subsidiary.custrecord_brl_subsd_t_fed_tx_reg as federaltaxregister,
+case when LENGTH(subsidiary.custrecord_brl_subsd_t_fed_tx_reg) <= 14 then '01' else '02' end as typereceiver,
+TO_CHAR(custrecord_brl_bnkginf_i_cur_fl_num_c750) as curdeliveryfilenumber,
+bank.custrecord_brl_bank_t_ispb as bankispbcode,
+TO_CHAR(CURRENT_DATE, 'YYYYMMDD') as filegenerationdate
+from customrecord_brl_banking_info (nolock) as bankinginfo
+inner join subsidiary (nolock) on subsidiary.id = bankinginfo.custrecord_brl_bnkginf_l_subsidiary
+inner join customrecord_brl_bank (nolock) as bank on bank.id = bankinginfo.custrecord_brl_bnkginf_l_bank
+inner join customlist_brl_bank_acct_type (nolock) as bankaccttype on bankaccttype.id = bankinginfo.custrecord_brl_bnkginf_l_bank_acct_type
+left join customrecord_brl_pix_preferences (nolock) as pixprefer on pixprefer.custrecord_brl_pixpref_l_bank_info = bankinginfo.id
+where bankinginfo.id = '{bankingInformationId}'";;;;
+brl_c750d_febraban_file_details_1;Registro Detalhe Obrigatório - Conteúdo 1;;brl_c750d_febraban_file_details;1;;1;lfb_section_source_type_data;customsearch_brl_cnab750_dlvr_file;;;;billingDocumentIdentification;
+brl_c750d_febraban_file_details_3;Registro Detalhe Obrigatório - Conteúdo 3;brl_c750d_febraban_file_details_1;brl_c750d_febraban_file_details;3;;2;lfb_section_source_type_data;;;;billingDocumentIdentification;;isPixTranferCodeDynamic
+brl_c750d_febraban_file_trailer_9;Registro Trailer de Arquivo - Conteúdo 9;;brl_c750d_febraban_file_trailer;9;;1;lfb_section_source_type_header_trailer;;;;;;
+brl_c240d_bradesco_file_header_0;Registro Header de Arquivo - Conteúdo 0;;brl_c240d_bradesco_file_header;0;;1;lfb_section_source_type_data;;"select top 1
+subsidiary.custrecord_brl_subsd_t_fed_tx_reg as federaltaxregistration,
+custrecord_brl_bnkginf_t_agrmt_num_c240 as agreementcode,
+custrecord_brl_bnkginf_t_branch_num as branchcode,
+custrecord_brl_bnkginf_t_branch_check_dg as branchcheckingdigit,
+custrecord_brl_bnkginf_t_acc_num as accountnumber,
+custrecord_brl_bnkginf_t_acc_check_dg as accountcheckingdigit,
+subsidiary.legalname as subsidiaryname,
+TO_CHAR(CURRENT_DATE, 'DDMMYYYY') as filegenerationdate,
+TO_CHAR(CURRENT_DATE, 'HH24MMSS') as filegenerationtime,
+TO_CHAR(custrecord_brl_bnkginf_i_cur_fl_num_c240) as currentdeliveryfilenumber
+from customrecord_brl_banking_info (nolock) as bankinginfo
+inner join subsidiary (nolock) on subsidiary.id = bankinginfo.custrecord_brl_bnkginf_l_subsidiary
+where bankinginfo.id = '{bankingInformationId}'";;;;
+brl_c240d_bradesco_batch_header_1a;Registro Header de Lote - Conteúdo 1 - Segmento A;;brl_c240d_bradesco_file_details_a;1A;;1;lfb_section_source_type_data;customsearch_brl_cnab240_dlvr_file;;batchHeaderACode;;batchHeaderAKey;
+brl_c240d_bradesco_file_details_a;Registro Detalhe Obrigatório - Conteúdo A;brl_c240d_bradesco_batch_header_1a;brl_c240d_bradesco_file_details_a;A;;2;lfb_section_source_type_data;;;;batchHeaderAKey;installmentKey;
+brl_c240d_bradesco_file_details_b_trf;Registro Detalhe Obrigatório - Conteúdo B - Transferência;brl_c240d_bradesco_file_details_a;brl_c240d_bradesco_file_details_a;BTRF;;3;lfb_section_source_type_data;;;;installmentKey;;isBankTransfer
+brl_c240d_bradesco_file_details_b_pix;Registro Detalhe Obrigatório - Conteúdo B - PIX;brl_c240d_bradesco_file_details_a;brl_c240d_bradesco_file_details_a;BPIX;;4;lfb_section_source_type_data;;;;installmentKey;;isPixTransfer
+brl_c240d_bradesco_batch_trailer_5a;Registro Trailer de Lote - Conteúdo 5 - Segmento A;brl_c240d_bradesco_batch_header_1a;brl_c240d_bradesco_file_details_a;5A;;5;lfb_section_source_type_data;;;batchHeaderACode;batchHeaderAKey;;
+brl_c240d_bradesco_batch_header_1j;Registro Header de Lote - Conteúdo 1 - Segmento J;;brl_c240d_bradesco_file_details_j;1J;;1;lfb_section_source_type_data;customsearch_brl_cnab240_dlvr_file;;batchHeaderJCode;;batchHeaderJKey;
+brl_c240d_bradesco_file_details_j;Registro Detalhe Obrigatório - Conteúdo J;brl_c240d_bradesco_batch_header_1j;brl_c240d_bradesco_file_details_j;J;;2;lfb_section_source_type_data;;;;batchHeaderJKey;installmentKey;
+brl_c240d_bradesco_file_details_j52_bslp;Registro Detalhe Opcional - Conteúdo J52 - Boletos;brl_c240d_bradesco_file_details_j;brl_c240d_bradesco_file_details_j;J52BSLP;;3;lfb_section_source_type_data;;;;installmentKey;;isBankSlip
+brl_c240d_bradesco_file_details_j52_qrcd;Registro Detalhe Opcional - Conteúdo J52 - QR Code;brl_c240d_bradesco_file_details_j;brl_c240d_bradesco_file_details_j;J52QRCD;;4;lfb_section_source_type_data;;;;installmentKey;;isQrCode
+brl_c240d_bradesco_batch_trailer_5j;Registro Trailer de Lote - Conteúdo 5 - Segmento J;brl_c240d_bradesco_batch_header_1j;brl_c240d_bradesco_file_details_j;5J;;5;lfb_section_source_type_data;;;batchHeaderJCode;batchHeaderJKey;;
+brl_c240d_bradesco_batch_header_1o;Registro Header de Lote - Conteúdo 1 - Segmento O;;brl_c240d_bradesco_file_details_o;1O;;1;lfb_section_source_type_data;customsearch_brl_cnab240_dlvr_file;;batchHeaderOCode;;batchHeaderOKey;
+brl_c240d_bradesco_file_details_o;Registro Detalhe Obrigatório - Conteúdo O;brl_c240d_bradesco_batch_header_1o;brl_c240d_bradesco_file_details_o;O;;2;lfb_section_source_type_data;;;;batchHeaderOKey;installmentKey;
+brl_c240d_bradesco_batch_trailer_5o;Registro Trailer de Lote - Conteúdo 5 - Segmento O;brl_c240d_bradesco_batch_header_1o;brl_c240d_bradesco_file_details_o;5O;;3;lfb_section_source_type_data;;;batchHeaderOCode;batchHeaderOKey;;
+brl_c240d_bradesco_file_trailer_9;Registro Trailer de Arquivo - Conteúdo 9;;brl_c240d_bradesco_file_trailer;9;;1;lfb_section_source_type_header_trailer;;;;;;
+brl_c240d_santander_file_header_0;Registro Header de Arquivo - Conteúdo 0;;brl_c240d_santander_file_header;0;;1;lfb_section_source_type_data;;"select top 1
+subsidiary.custrecord_brl_subsd_t_fed_tx_reg as federaltaxregistration,
+custrecord_brl_bnkginf_t_branch_num as branchcode,
+custrecord_brl_bnkginf_t_branch_check_dg as branchcheckingdigit,
+custrecord_brl_bnkginf_t_acc_num as accountnumber,
+custrecord_brl_bnkginf_t_acc_check_dg as accountcheckingdigit,
+custrecord_brl_bnkginf_t_agrmt_num_c240 AS agreementnumber,
+TO_CHAR(custrecord_brl_bnkginf_i_cur_fl_num_c240) AS currentdeliveryfile,
+subsidiary.legalname as subsidiaryname,
+TO_CHAR(CURRENT_DATE, 'DDMMYYYY') as filegenerationdate,
+TO_CHAR(CURRENT_DATE, 'HH24MMSS') as filegenerationtime
+from customrecord_brl_banking_info (nolock) as bankinginfo
+inner join subsidiary (nolock) on subsidiary.id = bankinginfo.custrecord_brl_bnkginf_l_subsidiary
+where bankinginfo.id = '{bankingInformationId}'";;;;
+brl_c240d_santander_batch_header_1a;Registro Header de Lote - Conteúdo 1 - Segmento A;;brl_c240d_santander_file_details_a;1A;;1;lfb_section_source_type_data;customsearch_brl_cnab240_dlvr_file;;batchHeaderACode;;batchHeaderAKey;
+brl_c240d_santander_file_details_a;Registro Detalhe Obrigatório - Conteúdo A;brl_c240d_santander_batch_header_1a;brl_c240d_santander_file_details_a;A;;2;lfb_section_source_type_data;;;;batchHeaderAKey;installmentKey;
+brl_c240d_santander_file_details_b_trf;Registro Detalhe Opcional - Conteúdo B - Transferência;brl_c240d_santander_file_details_a;brl_c240d_santander_file_details_a;BTRF;;3;lfb_section_source_type_data;;;;installmentKey;;isBankTransfer
+brl_c240d_santander_file_details_b_pix;Registro Detalhe Opcional - Conteúdo B - PIX;brl_c240d_santander_file_details_a;brl_c240d_santander_file_details_a;BPIX;;4;lfb_section_source_type_data;;;;installmentKey;;isPixTransfer
+brl_c240d_santander_batch_trailer_5a;Registro Trailer de Lote - Conteúdo 5 - Segmento A;brl_c240d_santander_batch_header_1a;brl_c240d_santander_file_details_a;5A;;5;lfb_section_source_type_data;;;batchHeaderACode;batchHeaderAKey;;
+brl_c240d_santander_batch_header_1j;Registro Header de Lote - Conteúdo 1 - Segmento J;;brl_c240d_santander_file_details_j;1J;;1;lfb_section_source_type_data;customsearch_brl_cnab240_dlvr_file;;batchHeaderJCode;;batchHeaderJKey;
+brl_c240d_santander_file_details_j;Registro Detalhe Obrigatório - Conteúdo J;brl_c240d_santander_batch_header_1j;brl_c240d_santander_file_details_j;J;;2;lfb_section_source_type_data;;;;batchHeaderJKey;installmentKey;
+brl_c240d_santander_file_details_j52;Registro Detalhe Opcional - Conteúdo J52;brl_c240d_santander_file_details_j;brl_c240d_santander_file_details_j;J52;;3;lfb_section_source_type_data;;;;installmentKey;;isBankSlip
+brl_c240d_santander_batch_trailer_5j;Registro Trailer de Lote - Conteúdo 5 - Segmento J;brl_c240d_santander_batch_header_1j;brl_c240d_santander_file_details_j;5J;;5;lfb_section_source_type_data;;;batchHeaderJCode;batchHeaderJKey;;
+brl_c240d_santander_batch_header_1o;Registro Header de Lote - Conteúdo 1 - Segmento O;;brl_c240d_santander_file_details_o;1O;;1;lfb_section_source_type_data;customsearch_brl_cnab240_dlvr_file;;batchHeaderOCode;;batchHeaderOKey;
+brl_c240d_santander_file_details_o;Registro Detalhe Obrigatório - Conteúdo O;brl_c240d_santander_batch_header_1o;brl_c240d_santander_file_details_o;O;;2;lfb_section_source_type_data;;;;batchHeaderOKey;installmentKey;
+brl_c240d_santander_batch_trailer_5o;Registro Trailer de Lote - Conteúdo 5 - Segmento O;brl_c240d_santander_batch_header_1o;brl_c240d_santander_file_details_o;5O;;3;lfb_section_source_type_data;;;batchHeaderOCode;batchHeaderOKey;;
+brl_c240d_santander_file_trailer_9;Registro Trailer de Arquivo - Conteúdo 9;;brl_c240d_santander_file_trailer;9;;1;lfb_section_source_type_header_trailer;;;;;;
+brl_c400r_bb_file_details_7;Registro Detalhe Obrigatório - Conteúdo 7;;brl_c400r_bb_file_details;7;;1;lfb_section_source_type_data;;;;;;
+brl_c400r_santander_file_details_1;Registro Detalhe Obrigatório - Conteúdo 1;;brl_c400r_santander_file_details;1;;1;lfb_section_source_type_data;;;;;;
+brl_c400r_bradesco_file_details_1;Registro Detalhe Obrigatório - Conteúdo 1;;brl_c400r_bradesco_file_details;1;;1;lfb_section_source_type_data;;;;;;
+brl_c240d_bb_file_header_0;Registro Header de Arquivo - Conteúdo 0;;brl_c240d_bb_file_header;0;;1;lfb_section_source_type_data;;"select top 1
+subsidiary.custrecord_brl_subsd_t_fed_tx_reg as federaltaxregistration,
+custrecord_brl_bnkginf_t_branch_num as branchcode,
+custrecord_brl_bnkginf_t_branch_check_dg as branchcheckdigit,
+custrecord_brl_bnkginf_t_acc_num as accountnumber,
+custrecord_brl_bnkginf_t_acc_check_dg as accountcheckingdigit,
+custrecord_brl_bnkginf_t_agrmt_num_c240 as agreementnumber,
+TO_CHAR(custrecord_brl_bnkginf_i_cur_fl_num_c240) as currentfilenumber,
+subsidiary.name as subsidiaryname,
+TO_CHAR(CURRENT_DATE, 'DDMMYYYY') as filegenerationdate,
+TO_CHAR(CURRENT_DATE, 'HH24MMSS') as filegenerationtime
+from customrecord_brl_banking_info (nolock) as bankinginfo
+inner join subsidiary (nolock) on subsidiary.id = bankinginfo.custrecord_brl_bnkginf_l_subsidiary
+where bankinginfo.id = '{bankingInformationId}'";;;;
+brl_c240d_bb_batch_header_1a;Registro Header de Lote - Conteúdo 1 - Segmento A;;brl_c240d_bb_file_details_a;1A;;1;lfb_section_source_type_data;customsearch_brl_cnab240_dlvr_file;;batchHeaderACode;;batchHeaderAKey;
+brl_c240d_bb_file_details_a;Registro Detalhe Obrigatório - Conteúdo A;brl_c240d_bb_batch_header_1a;brl_c240d_bb_file_details_a;A;;2;lfb_section_source_type_data;;;;batchHeaderAKey;installmentKey;
+brl_c240d_bb_file_details_b_trf;Registro Detalhe Opcional - Conteúdo B - Transferência;brl_c240d_bb_file_details_a;brl_c240d_bb_file_details_a;BTRF;;3;lfb_section_source_type_data;;;;installmentKey;;isBankTransfer
+brl_c240d_bb_file_details_b_pix;Registro Detalhe Opcional - Conteúdo B - PIX;brl_c240d_bb_file_details_a;brl_c240d_bb_file_details_a;BPIX;;4;lfb_section_source_type_data;;;;installmentKey;;isPixTransfer
+brl_c240d_bb_batch_trailer_5a;Registro Trailer de Lote - Conteúdo 5 - Segmento A;brl_c240d_bb_batch_header_1a;brl_c240d_bb_file_details_a;5A;;5;lfb_section_source_type_data;;;batchHeaderACode;batchHeaderAKey;;
+brl_c240d_bb_batch_header_1j;Registro Header de Lote - Conteúdo 1 - Segmento J;;brl_c240d_bb_file_details_j;1J;;1;lfb_section_source_type_data;customsearch_brl_cnab240_dlvr_file;;batchHeaderJCode;;batchHeaderJKey;
+brl_c240d_bb_file_details_j;Registro Detalhe Obrigatório - Conteúdo J;brl_c240d_bb_batch_header_1j;brl_c240d_bb_file_details_j;J;;2;lfb_section_source_type_data;;;;batchHeaderJKey;installmentKey;
+brl_c240d_bb_file_details_j52_bslp;Registro Detalhe Opcional - Conteúdo J52 - Boletos;brl_c240d_bb_file_details_j;brl_c240d_bb_file_details_j;J52BSLP;;3;lfb_section_source_type_data;;;;installmentKey;;isBankSlip
+brl_c240d_bb_file_details_j52_qrcd;Registro Detalhe Opcional - Conteúdo J52 - QR Code;brl_c240d_bb_file_details_j;brl_c240d_bb_file_details_j;J52QRCD;;4;lfb_section_source_type_data;;;;installmentKey;;isQrCode
+brl_c240d_bb_batch_trailer_5j;Registro Trailer de Lote - Conteúdo 5 - Segmento J;brl_c240d_bb_batch_header_1j;brl_c240d_bb_file_details_j;5J;;5;lfb_section_source_type_data;;;batchHeaderJCode;batchHeaderJKey;;
+brl_c240d_bb_batch_header_1o;Registro Header de Lote - Conteúdo 1 - Segmento O;;brl_c240d_bb_file_details_o;1O;;1;lfb_section_source_type_data;customsearch_brl_cnab240_dlvr_file;;batchHeaderOCode;;batchHeaderOKey;
+brl_c240d_bb_file_details_o;Registro Detalhe Obrigatório - Conteúdo O;brl_c240d_bb_batch_header_1o;brl_c240d_bb_file_details_o;O;;2;lfb_section_source_type_data;;;;batchHeaderOKey;installmentKey;
+brl_c240d_bb_batch_trailer_5o;Registro Trailer de Lote - Conteúdo 5 - Segmento O;brl_c240d_bb_batch_header_1o;brl_c240d_bb_file_details_o;5O;;3;lfb_section_source_type_data;;;batchHeaderOCode;batchHeaderOKey;;
+brl_c240d_bb_file_trailer_9;Registro Trailer de Arquivo - Conteúdo 9;;brl_c240d_bb_file_trailer;9;;1;lfb_section_source_type_header_trailer;;;;;;
+brl_c240r_bradesco_file_details_a;Registro Detalhe Obrigatório - Conteúdo A;;brl_c240r_bradesco_file_details_a;A;;1;lfb_section_source_type_data;;;;;;
+brl_c240r_bradesco_file_details_j;Registro Detalhe Obrigatório - Conteúdo J;;brl_c240r_bradesco_file_details_j;J;;1;lfb_section_source_type_data;;;;;;
+brl_c240r_bradesco_file_details_o;Registro Detalhe Obrigatório - Conteúdo O;;brl_c240r_bradesco_file_details_o;O;;1;lfb_section_source_type_data;;;;;;
+brl_c240r_santander_file_details_a;Registro Detalhe Obrigatório - Conteúdo A;;brl_c240r_santander_file_details_a;A;;1;lfb_section_source_type_data;;;;;;
+brl_c240r_santander_file_details_j;Registro Detalhe Obrigatório - Conteúdo J;;brl_c240r_santander_file_details_j;J;;1;lfb_section_source_type_data;;;;;;
+brl_c240r_santander_file_details_o;Registro Detalhe Obrigatório - Conteúdo O;;brl_c240r_santander_file_details_o;O;;1;lfb_section_source_type_data;;;;;;
+brl_c240r_bb_file_details_a;Registro Detalhe Obrigatório - Conteúdo A;;brl_c240r_bb_file_details_a;A;;1;lfb_section_source_type_data;;;;;;
+brl_c240r_bb_file_details_j;Registro Detalhe Obrigatório - Conteúdo J;;brl_c240r_bb_file_details_j;J;;1;lfb_section_source_type_data;;;;;;
+brl_c240r_bb_file_details_o;Registro Detalhe Obrigatório - Conteúdo O;;brl_c240r_bb_file_details_o;O;;1;lfb_section_source_type_data;;;;;;
+brl_c750r_febraban_file_details_1;Registro Detalhe Obrigatório - Conteúdo 1;;brl_c750r_febraban_file_details;1;;1;lfb_section_source_type_data;;;;;;
+brl_c750r_febraban_file_details_5;Registro Detalhe Obrigatório - Conteúdo 5;;brl_c750r_febraban_file_details;5;;2;lfb_section_source_type_data;;;;;;

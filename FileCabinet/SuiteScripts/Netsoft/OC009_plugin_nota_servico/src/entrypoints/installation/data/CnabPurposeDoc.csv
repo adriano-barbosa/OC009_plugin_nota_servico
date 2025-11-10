@@ -1,0 +1,19 @@
+externalid;custrecord_brl_cpurdoc_t_code;name;custrecord_brl_cpurdoc_ta_description;custrecord_brl_cpurdoc_m_bank;custrecord_brl_cpurdoc_f_std_record
+brl_cnab_purpose_doc_01;01;Crédito em Conta;Crédito em Conta;60701190|60746948|90400888;T
+brl_cnab_purpose_doc_02;02;Pagamento de Aluguel / Condomínio;Pagamento de Aluguel / Condomínio;60701190|60746948|90400888|0;T
+brl_cnab_purpose_doc_03;03;Pagamento de Duplicata / Títulos;Pagamento de Duplicata / Títulos;60701190|60746948|90400888|0;T
+brl_cnab_purpose_doc_04;04;Pagamento de Dividendos;Pagamento de Dividendos;60701190|60746948|90400888|0;T
+brl_cnab_purpose_doc_05;05;Pagamento de Mensalidade Escolar;Pagamento de Mensalidade Escolar;60701190|60746948|90400888|0;T
+brl_cnab_purpose_doc_06;06;Pagamento de Salários;Pagamento de Salários;60701190|60746948|0;T
+brl_cnab_purpose_doc_07;07;Pagamento de Fornecedores / Honorários;Pagamento de Fornecedores / Honorários;60701190|60746948|90400888|0;T
+brl_cnab_purpose_doc_08;08;Operações de Câmbio / Fundos;Operações de Câmbio / Fundos;60701190|60746948|90400888|0;T
+brl_cnab_purpose_doc_09;09;Repasse de Arrecadação / Pagamento de Tributos;Repasse de Arrecadação / Pagamento de Tributos;60701190|60746948|90400888|0;T
+brl_cnab_purpose_doc_10;10;Transferência Internacional de Reais;Transferência Internacional de Reais;60701190|60746948|0;T
+brl_cnab_purpose_doc_11;11;Doc Para Poupança;Doc Para Poupança;60701190|60746948|90400888|0;T
+brl_cnab_purpose_doc_12;12;Doc Para Depósito Judicial;Doc Para Depósito Judicial;60701190|60746948|90400888|0;T
+brl_cnab_purpose_doc_13;13;Pensão Alimentícia;Pensão Alimentícia;60701190|60746948|90400888|0;T
+brl_cnab_purpose_doc_99;99;Outros;Outros;60701190|90400888|0;T
+brl_cnab_purpose_doc_16;16;Pagamento de Bolsa Auxílio;Pagamento de Bolsa Auxílio;60746948|0;T
+brl_cnab_purpose_doc_17;17;Remuneração à Cooperado;Remuneração à Cooperado;60746948|0;T
+brl_cnab_purpose_doc_18;18;Pagamento de Honorários;Pagamento de Honorários;60746948|0;T
+brl_cnab_purpose_doc_19;19;Pagamento de Prebenda (Remuneração a Padres e Sacerdotes);Pagamento de Prebenda (Remuneração a Padres e Sacerdotes);60746948|0;T

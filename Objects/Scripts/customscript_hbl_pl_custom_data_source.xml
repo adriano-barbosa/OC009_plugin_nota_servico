@@ -1,0 +1,13 @@
+<pluginimplementation scriptid="customscript_hbl_pl_custom_data_source">
+  <customplugintype>[scriptid=customscript_ei_pl_inject_data_source]</customplugintype>
+  <description></description>
+  <isinactive>F</isinactive>
+  <loglevel>DEBUG</loglevel>
+  <name>Brazil E-Document DS Ituran Plug-in</name>
+  <notifyadmins>F</notifyadmins>
+  <notifyemails></notifyemails>
+  <notifyowner>T</notifyowner>
+  <notifyuser>F</notifyuser>
+  <scriptfile>[/SuiteScripts/Netsoft/OC009_plugin_nota_servico/entrypoints/plugin/ituran_brl_pl_custom_data_source.js]</scriptfile>
+  <status>RELEASED</status>
+</pluginimplementation>

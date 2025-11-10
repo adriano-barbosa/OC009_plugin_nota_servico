@@ -1,0 +1,39 @@
+externalid;custrecord_brl_csvctp_t_code;name;custrecord_brl_csvctp_ta_description;custrecord_brl_csvctp_m_bank;custrecord_brl_csvctp_f_std_record
+brl_cnab_service_type_10;10;Dividendos;Dividendos;60701190|60746948|90400888;T
+brl_cnab_service_type_15;15;Debêntures;Debêntures;60701190;T
+brl_cnab_service_type_20;20;Fornecedores;Fornecedores;60701190|60746948|90400888|0;T
+brl_cnab_service_type_22;22;Tributos;Tributos;60701190|60746948|90400888;T
+brl_cnab_service_type_30;30;Salários;Salários;60701190|60746948|0;T
+brl_cnab_service_type_40;40;Fundos de Investimentos;Fundos de Investimentos;60701190|60746948;T
+brl_cnab_service_type_50;50;Sinistros de Seguros;Sinistros de Seguros;60701190|60746948|90400888;T
+brl_cnab_service_type_60;60;Despesas Viajante em Trânsito;Despesas Viajante em Trânsito;60701190|60746948|90400888;T
+brl_cnab_service_type_80;80;Representantes Autorizados;Representantes Autorizados;60701190|60746948;T
+brl_cnab_service_type_90;90;Benefícios;Benefícios;60701190|60746948;T
+brl_cnab_service_type_98;98;Diversos;Diversos;60701190|60746948|0;T
+brl_cnab_service_type_01;01;Cobrança;Cobrança;60746948;T
+brl_cnab_service_type_03;03;Bloqueto Eletrônico;Bloqueto Eletrônico;60746948|90400888;T
+brl_cnab_service_type_04;04;Conciliação Bancária;Conciliação Bancária;60746948;T
+brl_cnab_service_type_05;05;Débitos;Débitos;60746948;T
+brl_cnab_service_type_06;06;Custódia de Cheques;Custódia de Cheques;60746948;T
+brl_cnab_service_type_07;07;Gestão de Caixa;Gestão de Caixa;60746948;T
+brl_cnab_service_type_08;08;Consulta/Informação Margem;Consulta/Informação Margem;60746948;T
+brl_cnab_service_type_09;09;Averbação da Consignação/Retenção;Averbação da Consignação/Retenção;60746948;T
+brl_cnab_service_type_11;11;Manutenção da Consignação;Manutenção da Consignação;60746948;T
+brl_cnab_service_type_12;12;Consignação de Parcelas;Consignação de Parcelas;60746948;T
+brl_cnab_service_type_13;13;Glosa da Consignação (INSS);Glosa da Consignação (INSS);60746948;T
+brl_cnab_service_type_14;14;Consulta de Tributos a pagar;Consulta de Tributos a pagar;60746948|90400888;T
+brl_cnab_service_type_25;25;Compror;Compror;60746948;T
+brl_cnab_service_type_26;26;Compror Rotativo;Compror Rotativo;60746948;T
+brl_cnab_service_type_29;29;Alegação do Pagador;Alegação do Pagador;60746948|90400888;T
+brl_cnab_service_type_32;32;Pagamento de honorários;Pagamento de honorários;60746948;T
+brl_cnab_service_type_33;33;Pagamento de bolsa auxílio;Pagamento de bolsa auxílio;60746948;T
+brl_cnab_service_type_34;34;Pagamento de prebenda (remuneração a padres e sacerdotes);Pagamento de prebenda (remuneração a padres e sacerdotes);60746948;T
+brl_cnab_service_type_41;41;Vendor a Termo;Vendor a Termo;60746948;T
+brl_cnab_service_type_70;70;Pagamento Autorizado;Pagamento Autorizado;60746948|90400888;T
+brl_cnab_service_type_75;75;Pagamento Credenciados;Pagamento Credenciados;60746948|90400888;T
+brl_cnab_service_type_77;77;Pagamento de Remuneração;Pagamento de Remuneração;60746948;T
+brl_cnab_service_type_99;99;Exclusivo Bradesco;Exclusivo Bradesco;60746948;T
+brl_cnab_service_type_23;23;Interoperabilidade entre contas de instituições de Pagamentos;Interoperabilidade entre contas de instituições de Pagamentos;90400888;T
+brl_cnab_service_type_80;80;Representantes Autorizados;Representantes Autorizados;90400888;T
+brl_cnab_service_type_90;90;Benefícios;Benefícios;90400888;T
+brl_cnab_service_type_98;98;Diversos;Diversos;90400888;T

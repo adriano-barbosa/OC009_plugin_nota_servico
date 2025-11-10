@@ -1,0 +1,8 @@
+externalid;custrecord_brl_ctclhs_t_code;name;custrecord_brl_ctclhs_ta_description;custrecord_brl_ctclhs_m_bank;custrecord_brl_ctclhs_f_std_record
+brl_cnab_cent_clear_house_888;888;TED;TED;60701190;T
+brl_cnab_cent_clear_house_009;009;PIX (SPI);PIX (SPI);60701190|60746948|90400888;T
+brl_cnab_cent_clear_house_018;018;TED (STR, CIP);TED (STR, CIP);60746948|90400888|0;T
+brl_cnab_cent_clear_house_700;700;DOC (COMPE);DOC (COMPE);60746948|90400888|0;T
+brl_cnab_cent_clear_house_988;988;TED (STR/CIP);TED (STR/CIP);60746948;T
+brl_cnab_cent_clear_house_00;00;CC;CC;90400888;T
+brl_cnab_cent_clear_house_810;810;TED STR;TED STR;90400888;T

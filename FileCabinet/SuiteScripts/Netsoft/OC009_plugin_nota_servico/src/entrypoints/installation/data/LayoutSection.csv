@@ -1,0 +1,59 @@
+externalid;name;custrecord_lfb_laytscton_l_file_layout;custrecord_lfb_laytscton_i_seq_number
+brl_c400d_itau_file_header;Registro Header de Arquivo;brl_c400d_itau;1
+brl_c400d_itau_file_details;Registro Detalhe Obrigatório;brl_c400d_itau;2
+brl_c400d_itau_file_trailer;Registro Trailer de Arquivo;brl_c400d_itau;3
+brl_c400r_itau_file_details;Registro Detalhe Obrigatório;brl_c400r_itau;1
+brl_c400d_bradesco_file_header;Registro Header de Arquivo;brl_c400d_bradesco;1
+brl_c400d_bradesco_file_details;Registro Detalhe Obrigatório;brl_c400d_bradesco;2
+brl_c400d_bradesco_file_trailer;Registro Trailer de Arquivo;brl_c400d_bradesco;3
+brl_c240d_itau_file_header;Registro Header de Arquivo;brl_c240d_itau;1
+brl_c240d_itau_file_details_a;Registro Lote Segmento A;brl_c240d_itau;2
+brl_c240d_itau_file_details_j;Registro Lote Segmento J;brl_c240d_itau;3
+brl_c240d_itau_file_details_o;Registro Lote Segmento O;brl_c240d_itau;4
+brl_c240d_itau_file_trailer;Registro Trailer de Arquivo;brl_c240d_itau;5
+brl_c240r_itau_file_details_a;Registro Detalhe Obrigatório A;brl_c240r_itau;1
+brl_c240r_itau_file_details_j;Registro Detalhe Obrigatório J;brl_c240r_itau;2
+brl_c240r_itau_file_details_o;Registro Detalhe Obrigatório O;brl_c240r_itau;3
+brl_c400d_santander_file_header;Registro Header de Arquivo;brl_c400d_santander;1
+brl_c400d_santander_file_details;Registro Detalhe Obrigatório;brl_c400d_santander;2
+brl_c400d_santander_file_trailer;Registro Trailer de Arquivo;brl_c400d_santander;3
+brl_c400d_bb_file_header;Registro Header de Arquivo;brl_c400d_bb;1
+brl_c400d_bb_file_details;Registro Detalhe Obrigatório;brl_c400d_bb;2
+brl_c400d_bb_file_trailer;Registro Trailer de Arquivo;brl_c400d_bb;3
+brl_c240d_bradesco_file_header;Registro Header de Arquivo;brl_c240d_bradesco;1
+brl_c240d_bradesco_file_details_a;Registro Lote Segmento A;brl_c240d_bradesco;2
+brl_c240d_bradesco_file_details_j;Registro Lote Segmento J;brl_c240d_bradesco;3
+brl_c240d_bradesco_file_details_o;Registro Lote Segmento O;brl_c240d_bradesco;4
+brl_c240d_bradesco_file_trailer;Registro Trailer de Arquivo;brl_c240d_bradesco;5
+brl_c400r_bb_file_details;Registro Detalhe Obrigatório;brl_c400r_bb;1
+brl_c400r_santander_file_details;Registro Detalhe Obrigatório;brl_c400r_santander;1
+brl_c400r_bradesco_file_details;Registro Detalhe Obrigatório;brl_c400r_bradesco;1
+brl_c750d_febraban_file_header;Registro Header de Arquivo;brl_c750d_febraban;1
+brl_c750d_febraban_file_details;Registro Detalhe Obrigatório;brl_c750d_febraban;2
+brl_c750d_febraban_file_trailer;Registro Trailer de Arquivo;brl_c750d_febraban;3
+brl_c240d_bradesco_file_header;Registro Header de Arquivo;brl_c240d_bradesco;1
+brl_c240d_bradesco_file_details_a;Registro Lote Segmento A;brl_c240d_bradesco;2
+brl_c240d_bradesco_file_details_j;Registro Lote Segmento J;brl_c240d_bradesco;3
+brl_c240d_bradesco_file_details_o;Registro Lote Segmento O;brl_c240d_bradesco;4
+brl_c240d_bradesco_file_trailer;Registro Trailer de Arquivo;brl_c240d_bradesco;5
+brl_c240d_santander_file_header;Registro Header de Arquivo;brl_c240d_santander;1
+brl_c240d_santander_file_details_a;Registro Lote Segmento A;brl_c240d_santander;2
+brl_c240d_santander_file_details_j;Registro Lote Segmento J;brl_c240d_santander;3
+brl_c240d_santander_file_details_o;Registro Lote Segmento O;brl_c240d_santander;4
+brl_c240d_santander_file_trailer;Registro Trailer de Arquivo;brl_c240d_santander;5
+brl_c240d_bb_file_header;Registro Header de Arquivo;brl_c240d_bb;1
+brl_c240d_bb_file_details_a;Registro Lote Segmento A;brl_c240d_bb;2
+brl_c240d_bb_file_details_j;Registro Lote Segmento J;brl_c240d_bb;3
+brl_c240d_bb_file_details_o;Registro Lote Segmento O;brl_c240d_bb;4
+brl_c240d_bb_file_trailer;Registro Trailer de Arquivo;brl_c240d_bb;5
+brl_c240r_bradesco_file_details_a;Registro Detalhe Obrigatório A;brl_c240r_bradesco;1
+brl_c240r_bradesco_file_details_j;Registro Detalhe Obrigatório J;brl_c240r_bradesco;2
+brl_c240r_bradesco_file_details_o;Registro Detalhe Obrigatório O;brl_c240r_bradesco;3
+brl_c240r_santander_file_details_a;Registro Detalhe Obrigatório A;brl_c240r_santander;1
+brl_c240r_santander_file_details_j;Registro Detalhe Obrigatório J;brl_c240r_santander;2
+brl_c240r_santander_file_details_o;Registro Detalhe Obrigatório O;brl_c240r_santander;3
+brl_c240r_bb_file_details_a;Registro Detalhe Obrigatório A;brl_c240r_bb;1
+brl_c240r_bb_file_details_j;Registro Detalhe Obrigatório J;brl_c240r_bb;2
+brl_c240r_bb_file_details_o;Registro Detalhe Obrigatório O;brl_c240r_bb;3
+brl_c750r_febraban_file_details;Registro Detalhe Obrigatório;brl_c750r_febraban;2
+

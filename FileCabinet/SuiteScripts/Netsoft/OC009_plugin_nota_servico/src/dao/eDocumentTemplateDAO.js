@@ -1,0 +1,41 @@
+/**
+ * @copyright © 2022, Oracle and/or its affiliates. All rights reserved.
+ *
+ * @NApiVersion 2.1
+ * @NModuleScope Public
+ */
+define(["require", "exports", "../dao/dao", "../entrypoints/plugin/brl_pl_ecs_cert_monitor", "../types/eDocumentCategory", "../types/eDocumentTemplate", "../types/eiTemplate", "../types/taxAuthority"], function (require, exports, dao_1, brl_pl_ecs_cert_monitor_1, eDocumentCategory_1, eDocumentTemplate_1, eiTemplate_1, taxAuthority_1) {
+    Object.defineProperty(exports, "__esModule", { value: true });
+    exports.queryGnreEDocTemplate = exports.queryNumberVoidingEDocTemplate = void 0;
+    // When this item is done we need to refactor this function
+    function queryNumberVoidingEDocTemplate(subsidiaryId) {
+        var queryWrapper = new dao_1.QueryWrapper();
+        var voidingNumberEDocumentData = null;
+        var sql = "\n        SELECT\n            ".concat(eDocumentTemplate_1.CertificationServiceOperationRecordType, ".").concat(eDocumentTemplate_1.CertificationServiceOperationFields.Template, " AS id,\n            ").concat(eiTemplate_1.EiTemplateTable, ".").concat(eiTemplate_1.EiTemplateFields.Name, " AS name,\n            ").concat(eiTemplate_1.EiTemplateTable, ".").concat(eiTemplate_1.EiTemplateFields.Content, " AS content\n        FROM\n            ").concat(eDocumentTemplate_1.EDocumentCertificationSettingsRecordType, " (NOLOCK)\n            JOIN ").concat(eDocumentCategory_1.EDocumentCategoryTable, " ON ").concat(eDocumentCategory_1.EDocumentCategoryTable, ".").concat(eDocumentCategory_1.EDocumentCategoryFields.Id, " = ").concat(eDocumentTemplate_1.EDocumentCertificationSettingsRecordType, ".").concat(eDocumentTemplate_1.EDocumentCertificationSettingsFields.Category, " AND \n                                              ").concat(eDocumentCategory_1.EDocumentCategoryTable, ".").concat(eDocumentCategory_1.EDocumentCategoryFields.ExternalId, " = '").concat(eDocumentCategory_1.EDocumentCategoryExternalId.Goods, "'\n            \n            JOIN ").concat(taxAuthority_1.TaxAuthorityRecordType, " (NOLOCK) ON ").concat(taxAuthority_1.TaxAuthorityRecordType, ".").concat(taxAuthority_1.TaxAuthorityRecordFields.Id, " = ").concat(eDocumentTemplate_1.EDocumentCertificationSettingsRecordType, ".").concat(eDocumentTemplate_1.EDocumentCertificationSettingsFields.TaxAuthority, "\n            \n            JOIN ").concat(eDocumentTemplate_1.CertificationServiceOperationRecordType, " (NOLOCK) ON ").concat(eDocumentTemplate_1.CertificationServiceOperationRecordType, ".").concat(eDocumentTemplate_1.CertificationServiceOperationFields.TaxAuthority, " = ").concat(taxAuthority_1.TaxAuthorityRecordType, ".").concat(taxAuthority_1.TaxAuthorityRecordFields.Id, "\n            \n            JOIN ").concat(eDocumentTemplate_1.CertificationOperationTypeRecordType, " (NOLOCK) ON ").concat(eDocumentTemplate_1.CertificationOperationTypeRecordType, ".").concat(eDocumentTemplate_1.CertificationOperationTypeFields.Id, " = ").concat(eDocumentTemplate_1.CertificationServiceOperationRecordType, ".").concat(eDocumentTemplate_1.CertificationServiceOperationFields.OperationType, " AND \n                                                                     ").concat(eDocumentTemplate_1.CertificationOperationTypeRecordType, ".").concat(eDocumentTemplate_1.CertificationOperationTypeFields.ExternalId, " = '").concat(brl_pl_ecs_cert_monitor_1.ECSOperationTypeEnum["Void Number"], "'\n                                                            \n            JOIN ").concat(eiTemplate_1.EiTemplateTable, " (NOLOCK) ON ").concat(eiTemplate_1.EiTemplateTable, ".").concat(eiTemplate_1.EiTemplateFields.Id, " =  ").concat(eDocumentTemplate_1.CertificationServiceOperationRecordType, ".").concat(eDocumentTemplate_1.CertificationServiceOperationFields.Template, "\n        WHERE \n            ").concat(eDocumentTemplate_1.EDocumentCertificationSettingsRecordType, ".").concat(eDocumentTemplate_1.EDocumentCertificationSettingsFields.Subsidiary, " = ").concat(subsidiaryId, "\n    ");
+        var queryResult = queryWrapper.runSuiteQL(sql);
+        if (queryResult && queryResult.length > 0) {
+            voidingNumberEDocumentData = {
+                id: queryResult[0]["id"],
+                name: queryResult[0]["name"],
+                content: queryResult[0]["content"]
+            };
+        }
+        return voidingNumberEDocumentData;
+    }
+    exports.queryNumberVoidingEDocTemplate = queryNumberVoidingEDocTemplate;
+    function queryGnreEDocTemplate(subsidiaryId) {
+        var queryWrapper = new dao_1.QueryWrapper();
+        var gnreEDocumentData = null;
+        var sql = "\n        SELECT\n            ".concat(eDocumentTemplate_1.CertificationServiceOperationRecordType, ".").concat(eDocumentTemplate_1.CertificationServiceOperationFields.Template, " AS id,\n            ").concat(eiTemplate_1.EiTemplateTable, ".").concat(eiTemplate_1.EiTemplateFields.Name, " AS name,\n            ").concat(eiTemplate_1.EiTemplateTable, ".").concat(eiTemplate_1.EiTemplateFields.Content, " AS content\n        FROM\n            ").concat(eDocumentTemplate_1.EDocumentCertificationSettingsRecordType, " (NOLOCK)\n            JOIN ").concat(eDocumentCategory_1.EDocumentCategoryTable, " ON ").concat(eDocumentCategory_1.EDocumentCategoryTable, ".").concat(eDocumentCategory_1.EDocumentCategoryFields.Id, " = ").concat(eDocumentTemplate_1.EDocumentCertificationSettingsRecordType, ".").concat(eDocumentTemplate_1.EDocumentCertificationSettingsFields.Category, " AND \n                                              ").concat(eDocumentCategory_1.EDocumentCategoryTable, ".").concat(eDocumentCategory_1.EDocumentCategoryFields.ExternalId, " = '").concat(eDocumentCategory_1.EDocumentCategoryExternalId.Gnre, "'\n            \n            JOIN ").concat(taxAuthority_1.TaxAuthorityRecordType, " (NOLOCK) ON ").concat(taxAuthority_1.TaxAuthorityRecordType, ".").concat(taxAuthority_1.TaxAuthorityRecordFields.Id, " = ").concat(eDocumentTemplate_1.EDocumentCertificationSettingsRecordType, ".").concat(eDocumentTemplate_1.EDocumentCertificationSettingsFields.TaxAuthority, "\n            \n            JOIN ").concat(eDocumentTemplate_1.CertificationServiceOperationRecordType, " (NOLOCK) ON ").concat(eDocumentTemplate_1.CertificationServiceOperationRecordType, ".").concat(eDocumentTemplate_1.CertificationServiceOperationFields.TaxAuthority, " = ").concat(taxAuthority_1.TaxAuthorityRecordType, ".").concat(taxAuthority_1.TaxAuthorityRecordFields.Id, "\n            \n            JOIN ").concat(eDocumentTemplate_1.CertificationOperationTypeRecordType, " (NOLOCK) ON ").concat(eDocumentTemplate_1.CertificationOperationTypeRecordType, ".").concat(eDocumentTemplate_1.CertificationOperationTypeFields.Id, " = ").concat(eDocumentTemplate_1.CertificationServiceOperationRecordType, ".").concat(eDocumentTemplate_1.CertificationServiceOperationFields.OperationType, " AND \n                                                                     ").concat(eDocumentTemplate_1.CertificationOperationTypeRecordType, ".").concat(eDocumentTemplate_1.CertificationOperationTypeFields.ExternalId, " = '").concat(brl_pl_ecs_cert_monitor_1.ECSOperationTypeEnum["Send E-Document"], "'\n                                                            \n            JOIN ").concat(eiTemplate_1.EiTemplateTable, " (NOLOCK) ON ").concat(eiTemplate_1.EiTemplateTable, ".").concat(eiTemplate_1.EiTemplateFields.Id, " =  ").concat(eDocumentTemplate_1.CertificationServiceOperationRecordType, ".").concat(eDocumentTemplate_1.CertificationServiceOperationFields.Template, "\n        WHERE \n            ").concat(eDocumentTemplate_1.EDocumentCertificationSettingsRecordType, ".").concat(eDocumentTemplate_1.EDocumentCertificationSettingsFields.Subsidiary, " = ").concat(subsidiaryId, "\n    ");
+        var queryResult = queryWrapper.runSuiteQL(sql);
+        if (queryResult && queryResult.length > 0) {
+            gnreEDocumentData = {
+                id: queryResult[0]["id"],
+                name: queryResult[0]["name"],
+                content: queryResult[0]["content"]
+            };
+        }
+        return gnreEDocumentData;
+    }
+    exports.queryGnreEDocTemplate = queryGnreEDocTemplate;
+});

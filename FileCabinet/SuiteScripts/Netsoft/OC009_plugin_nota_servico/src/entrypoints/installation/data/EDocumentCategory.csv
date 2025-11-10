@@ -1,0 +1,7 @@
+externalid;name;custrecord_ecs_category_f_std_record;custrecord_ecs_category_f_enb_crtset_vld;label;locale
+BRL_SAT_CASH_RECEIPT;SAT Cash Receipt;T;F;;
+BRL_SAT_CASH_RECEIPT;;;;Cupom Fiscal SAT;pt_BR
+BRL_TAX_EXPENSE_UTILITY;Tax, Expense or Utility Bill;T;F;;
+BRL_TAX_EXPENSE_UTILITY;;;;Fatura de Tributo, Despesa ou Serviço Público;pt_BR
+BRL_BILL_OF_LADING;Electronic Bill of Lading;T;F;;
+BRL_BILL_OF_LADING;;;;Conhecimento de transporte eletrônico;pt_BR

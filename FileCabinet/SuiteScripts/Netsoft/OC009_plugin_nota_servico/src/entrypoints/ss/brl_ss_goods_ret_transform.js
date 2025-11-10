@@ -1,0 +1,29 @@
+/**
+ * @copyright © 2024 Oracle and/or its affiliates. All rights reserved.
+ *
+ * @NApiVersion 2.1
+ * @NModuleScope Public
+ * @NScriptType Suitelet
+ */
+define(["require", "exports", "N/url", "N/log", "../../entity/goodsReturnEntity"], function (require, exports, url, log, goodsReturnEntity_1) {
+    Object.defineProperty(exports, "__esModule", { value: true });
+    exports.onRequest = void 0;
+    function onRequest(context) {
+        try {
+            var body = JSON.parse(context.request.body);
+            var transformedRecordId = (0, goodsReturnEntity_1.transformGoodsReturn)(body);
+            var transformedRecordUrl = url.resolveRecord({
+                recordType: body.targetRecordType,
+                recordId: transformedRecordId,
+                isEditMode: true,
+                params: { whence: "" }
+            });
+            context.response.write(transformedRecordUrl);
+        }
+        catch (err) {
+            log.error("Error occurred during transformation", err);
+            throw err;
+        }
+    }
+    exports.onRequest = onRequest;
+});

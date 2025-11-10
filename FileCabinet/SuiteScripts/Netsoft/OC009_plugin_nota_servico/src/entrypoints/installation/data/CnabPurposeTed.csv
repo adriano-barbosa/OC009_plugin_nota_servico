@@ -1,0 +1,45 @@
+externalid;custrecord_brl_cpurted_t_code;name;custrecord_brl_cpurted_ta_description;custrecord_brl_cpurted_m_bank;custrecord_brl_cpurted_f_std_record
+brl_cnab_purpose_ted_00001;00001;Pagamento de Impostos, Tributos e Taxas;Pagamento de Impostos, Tributos e Taxas;60701190|60746948|90400888|0;T
+brl_cnab_purpose_ted_00002;00002;Pagamento a Concessionárias de Serviço Público;Pagamento a Concessionárias de Serviço Público;60701190|60746948|90400888|0;T
+brl_cnab_purpose_ted_00003;00003;Pagamento de Dividendos;Pagamento de Dividendos;60701190|60746948|90400888|0;T
+brl_cnab_purpose_ted_00004;00004;Pagamento de Salários;Pagamento de Salários;60701190|60746948|0;T
+brl_cnab_purpose_ted_00005;00005;Pagamento de Fornecedores;Pagamento de Fornecedores;60701190|60746948|90400888|0;T
+brl_cnab_purpose_ted_00006;00006;Pagamento de Honorários;Pagamento de Honorários;60701190|60746948|90400888|0;T
+brl_cnab_purpose_ted_00007;00007;Pagamento de Aluguéis e Taxas e Condomínio;Pagamento de Aluguéis e Taxas e Condomínio;60701190|60746948|90400888|0;T
+brl_cnab_purpose_ted_00008;00008;Pagamento de Duplicatas e Títulos;Pagamento de Duplicatas e Títulos;60701190|60746948|90400888|0;T
+brl_cnab_purpose_ted_00009;00009;Pagamento de Mensalidades Escolares;Pagamento de Mensalidades Escolares;60701190|60746948|90400888|0;T
+brl_cnab_purpose_ted_00010;00010;Crédito em Conta Corrente ou Conta Poupança;Crédito em Conta Corrente ou Conta Poupança;60701190|60746948|90400888|0;T
+brl_cnab_purpose_ted_00011;00011;Pagamento a Corretoras;Pagamento a Corretoras;60701190|60746948|0;T
+brl_cnab_purpose_ted_00015;00015;Liquidação Financeira Operadora Cartão de Crédito;Liquidação Financeira Operadora Cartão de Crédito;60701190|60746948|0;T
+brl_cnab_purpose_ted_00016;00016;Crédito em Conta Investimento;Crédito em Conta Investimento;60701190|60746948|0;T
+brl_cnab_purpose_ted_00043;00043;Lei Rouanet - Patrocínio;Lei Rouanet - Patrocínio;60701190|60746948|0;T
+brl_cnab_purpose_ted_00044;00044;Lei Rouanet - Doação;Lei Rouanet - Doação;60701190|60746948|0;T
+brl_cnab_purpose_ted_00100;00100;Depósito Judicial;Depósito Judicial;60701190|60746948|90400888|0;T
+brl_cnab_purpose_ted_00101;00101;Pensão Alimentícia;Pensão Alimentícia;60701190|60746948|90400888|0;T
+brl_cnab_purpose_ted_00200;00200;Transferência Internacional de Reais;Transferência Internacional de Reais;60701190|60746948|0;T
+brl_cnab_purpose_ted_00201;00201;Ajuste Posição Mercado Futuro;Ajuste Posição Mercado Futuro;60701190|60746948|0;T
+brl_cnab_purpose_ted_00204;00204;Compra/Venda de Ações - Bolsas de Valores e Mercado de Balcão;Compra/Venda de Ações - Bolsas de Valores e Mercado de Balcão;60701190|60746948|0;T
+brl_cnab_purpose_ted_00205;00205;Contrato Referenciado em Ações/Índices de Ações - Bv/Bmf;Contrato Referenciado em Ações/Índices de Ações - Bv/Bmf;60701190|60746948|0;T
+brl_cnab_purpose_ted_00300;00300;Restituição de Imposto de Renda;Restituição de Imposto de Renda;60701190|60746948|0;T
+brl_cnab_purpose_ted_00500;00500;Restituição de Prêmio de Seguros;Restituição de Prêmio de Seguros;60701190|60746948|0;T
+brl_cnab_purpose_ted_00501;00501;Pagamento de Indenização de Sinistro de Seguro;Pagamento de Indenização de Sinistro de Seguro;60701190|60746948|0;T
+brl_cnab_purpose_ted_00502;00502;Pagamento de Prêmio de Co-Seguro;Pagamento de Prêmio de Co-Seguro;60701190|60746948|0;T
+brl_cnab_purpose_ted_00503;00503;Restituição de Prêmio de Co-Seguro;Restituição de Prêmio de Co-Seguro;60701190|60746948|0;T
+brl_cnab_purpose_ted_00504;00504;Pagamento de Indenização de Co-Seguro;Pagamento de Indenização de Co-Seguro;60701190|60746948|0;T
+brl_cnab_purpose_ted_00505;00505;Pagamento de Prêmio de Resseguro;Pagamento de Prêmio de Resseguro;60701190|60746948|0;T
+brl_cnab_purpose_ted_00506;00506;Restituição de Prêmio de Resseguro;Restituição de Prêmio de Resseguro;60701190|60746948|0;T
+brl_cnab_purpose_ted_00507;00507;Pagamento de Indenização de Sinistro de Resseguro;Pagamento de Indenização de Sinistro de Resseguro;60701190|60746948|0;T
+brl_cnab_purpose_ted_00508;00508;Restituição de Indenização de Sinistro de Resseguro;Restituição de Indenização de Sinistro de Resseguro;60701190|60746948|0;T
+brl_cnab_purpose_ted_00509;00509;Pagamento de Despesas com Sinistros;Pagamento de Despesas com Sinistros;60701190|60746948|0;T
+brl_cnab_purpose_ted_00510;00510;Pagamento de Inspeções/Vistorias Prévias;Pagamento de Inspeções/Vistorias Prévias;60701190|60746948|0;T
+brl_cnab_purpose_ted_00511;00511;Pagamento de Resgate de Título de Capitalização;Pagamento de Resgate de Título de Capitalização;60701190|60746948|0;T
+brl_cnab_purpose_ted_00512;00512;Pagamento de Sorteio de Título de Capitalização;Pagamento de Sorteio de Título de Capitalização;60701190|60746948|0;T
+brl_cnab_purpose_ted_00513;00513;Pagamento de Devolução de Mensalidade de Título de Capitalização;Pagamento de Devolução de Mensalidade de Título de Capitalização;60701190|60746948|0;T
+brl_cnab_purpose_ted_00514;00514;Restituição de Contribuição de Plano Previdenciário;Restituição de Contribuição de Plano Previdenciário;60701190|60746948|0;T
+brl_cnab_purpose_ted_00515;00515;Pagamento de Benefício Previdenciário de Pecúlio;Pagamento de Benefício Previdenciário de Pecúlio;60701190|60746948|0;T
+brl_cnab_purpose_ted_00516;00516;Pagamento de Benefício Previdenciário de Pensão;Pagamento de Benefício Previdenciário de Pensão;60701190|60746948|0;T
+brl_cnab_purpose_ted_00517;00517;Pagamento de Benefício Previdenciário de Aposentadoria;Pagamento de Benefício Previdenciário de Aposentadoria;60701190|60746948|0;T
+brl_cnab_purpose_ted_00518;00518;Pagamento de Resgate Previdenciário;Pagamento de Resgate Previdenciário;60701190|60746948|0;T
+brl_cnab_purpose_ted_00519;00519;Pagamento de Comissão de Corretagem;Pagamento de Comissão de Corretagem;60701190|60746948|0;T
+brl_cnab_purpose_ted_00520;00520;Pagamento de Transferências/Portabilidade de Reserva de Seguro/Previdência;Pagamento de Transferências/Portabilidade de Reserva de Seguro/Previdência;60701190|60746948|0;T
+brl_cnab_purpose_ted_99999;99999;Outros;Outros;90400888|0;T

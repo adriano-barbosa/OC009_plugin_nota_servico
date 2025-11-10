@@ -1,0 +1,4 @@
+externalid;name;custrecord_brl_grvncd_t_code;custrecord_brl_grvncd_t_tax_code;custrecord_brl_grvncd_f_std_record
+brl_gnre_rev_cod_100099;100099 - ICMS Subst. Tributária por Operação;100099;ICMS_ST_BR;T
+brl_gnre_rev_cod_100102;100102 - ICMS Consumidor Final Não Contribuinte Outra UF por Operação;100102;ICMS_DIFAL_BR;T
+brl_gnre_rev_cod_100129;100129 - ICMS Fundo Estadual de Combate à Pobreza por Operação;100129;FCP_ST_BR;T

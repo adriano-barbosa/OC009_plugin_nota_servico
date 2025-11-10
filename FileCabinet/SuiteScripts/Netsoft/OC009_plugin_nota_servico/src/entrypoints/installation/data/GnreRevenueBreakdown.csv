@@ -1,0 +1,114 @@
+externalid;name;custrecord_brl_grvnbk_t_code;custrecord_brl_grvnbk_f_std_record
+brl_gnre_rev_brk_000001;Dívida Ativa;000001;T
+brl_gnre_rev_brk_000002;Honorários Advocatícios;000002;T
+brl_gnre_rev_brk_000003;ICMS - Antecipação;000003;T
+brl_gnre_rev_brk_000004;ICMS - Combustível;000004;T
+brl_gnre_rev_brk_000005;ICMS - Diferencial de Alíquota;000005;T
+brl_gnre_rev_brk_000006;ICMS - Fundo Especial de Combate e Erradicação da Pobreza;000006;T
+brl_gnre_rev_brk_000007;ICMS - Substituição Tributária Interna;000007;T
+brl_gnre_rev_brk_000008;Parcelamento de Multas de Obrigações Acessórias;000008;T
+brl_gnre_rev_brk_000009;10 - Petições ou Requerimentos Dirigidos a Autoridades Administrativas Estaduais;000009;T
+brl_gnre_rev_brk_000010;10022 - Utilizado para Recolhimento do Imposto Postergado por Regime Especial;000010;T
+brl_gnre_rev_brk_000011;10030 - Repasse da Refinaria - Combustíveis e Outros;000011;T
+brl_gnre_rev_brk_000012;10049 - Substituição Tributária - Prazo Normal;000012;T
+brl_gnre_rev_brk_000013;10200 - Substituição Tributária - Mercadoria Desacompanhada de GNRE;000013;T
+brl_gnre_rev_brk_000014;10251 - Repasse da Refinaria - Combustíveis e Outros;000014;T
+brl_gnre_rev_brk_000015;10383 - Utilizado para Recolhimento da Parcela Única do Imposto, Equivalente a 100% do Montante Devido no Mês Anterior (ver classe 10391);000015;T
+brl_gnre_rev_brk_000016;10391 - Utilizado para Recolhimento do Valor Remanescente do Saldo Devedor do Imposto (ver classe 10383);000016;T
+brl_gnre_rev_brk_000017;1538 - ICMS Comércio Subst. Trib. Não Cadast.;000017;T
+brl_gnre_rev_brk_000018;1546 - ICMS com Comb. Liq. Gas. Sub. Trib. Não Cad.;000018;T
+brl_gnre_rev_brk_000019;1783 - ICMS com Comb Alcool Hidratado Sub Trib;000019;T
+brl_gnre_rev_brk_000020;1813 - ICMS Comércio Substituição Tributária;000020;T
+brl_gnre_rev_brk_000021;1821 - ICMS Comercio Comb. Liq. Gas. Subst. Tribut.;000021;T
+brl_gnre_rev_brk_000022;2550 - ICMS Industria Subst. Tribut. Não Cadas.;000022;T
+brl_gnre_rev_brk_000023;2810 - ICMS Industria Substituição Tributaria;000023;T
+brl_gnre_rev_brk_000024;3816 - ICMS Transp Substituição Tributaria;000024;T
+brl_gnre_rev_brk_000025;3824 - ICMS Comunicação Substituição Tributaria;000025;T
+brl_gnre_rev_brk_000026;4685 - ICMS Substituição Tributaria - GINF;000026;T
+brl_gnre_rev_brk_000027;6440 - ICMS Subst. Tributaria - Insumo/Outros;000027;T
+brl_gnre_rev_brk_000028;6459 - ICMS Subst. Tributaria - Ativo Imobiliz./Consumo;000028;T
+brl_gnre_rev_brk_000029;6475 - ICMS Subst. Tributaria Importação Porto Seco;000029;T
+brl_gnre_rev_brk_000030;6670 - ICMS Subst. Tributaria Transcrito-Parcelamento;000030;T
+brl_gnre_rev_brk_000031;6688 - ICMS Subst. Tributaria Transc. Form. Est-Parcelamento;000031;T
+brl_gnre_rev_brk_000032;1414 - ICMS Comercio Importação;000032;T
+brl_gnre_rev_brk_000033;1415 - ICMS Importação Courier;000033;T
+brl_gnre_rev_brk_000034;9888 - FUNDO COMBATE POBREZA-ST/NORMAL- POR OPERAÇÃO (SEM IE);000034;T
+brl_gnre_rev_brk_000035;ICMS - Declarado Energia Elétrica;000035;T
+brl_gnre_rev_brk_000036;ICMS - Declarado Comércio;000036;T
+brl_gnre_rev_brk_000037;ICMS - Declarado Indústria;000037;T
+brl_gnre_rev_brk_000038;ICMS - Denúncia Espontânea de Infração;000038;T
+brl_gnre_rev_brk_000039;ICMS - Pagamento Antecipado nas Entradas de Mercadorias Oriundas de Outras Unidades da Federação Efetuado por Empresa Simples Nacional;000039;T
+brl_gnre_rev_brk_000040;ICMS - Estorno Etanol Anidro;000040;T
+brl_gnre_rev_brk_000041;ICMS - Estorno Biodiesel;000041;T
+brl_gnre_rev_brk_000042;ICMS - Substituição Tributária Interestadual por Apuração;000042;T
+brl_gnre_rev_brk_000043;ICMS - Substituição Tributária de Serviços de Transporte;000043;T
+brl_gnre_rev_brk_000044;ICMS - Pagamento Antecipado nas Entradas de Mercadorias Oriundas de Outras Unidades da Federação Efetuado por Empresa Modalidade Geral;000044;T
+brl_gnre_rev_brk_000045;ICMS - Importação de Mercadoria Estrangeira;000045;T
+brl_gnre_rev_brk_000046;ICMS - Pagamento de Autorregularização;000046;T
+brl_gnre_rev_brk_000047;ICMS - Outros Pagamentos Antecipados;000047;T
+brl_gnre_rev_brk_000048;ICMS - Produtor Primário;000048;T
+brl_gnre_rev_brk_000049;ICMS - Carne e Gado;000049;T
+brl_gnre_rev_brk_000050;10464 - Substituição Tributária Declarado DeSTDA Vencimento dia 10 Segundo Mês.;000050;T
+brl_gnre_rev_brk_000051;Fundo Estadual de Combate à Pobreza Por Operação EC/87;000051;T
+brl_gnre_rev_brk_000052;Fundo Estadual de Combate à Pobreza Por Operação Substituição Tributária;000052;T
+brl_gnre_rev_brk_000053;Fundo Estadual de Combate à Pobreza por Apuração EC/87;000053;T
+brl_gnre_rev_brk_000054;Fundo Estadual de Combate à Pobreza por Apuração Substituição Tributária;000054;T
+brl_gnre_rev_brk_000055;6666 - ICMS DIFAL EC87/15- POR OPERAÇÃO (SEM IE);000055;T
+brl_gnre_rev_brk_000056;6667 - ICMS DIFAL-EC87/15 - APURAÇÃO MENSAL;000056;T
+brl_gnre_rev_brk_000057;9879 - Fundo Combate Pobreza-Operação-EC87/15-POR OPERAÇÃO (SEM IE);000057;T
+brl_gnre_rev_brk_000058;9880 - Fundo Combate Pobreza-EC87/15 - APURAÇÃO MENSAL;000058;T
+brl_gnre_rev_brk_000059;Ressarcimento Convênio SEFAZ Virtual RS;000059;T
+brl_gnre_rev_brk_000060;Repasse ICMS Provisionado - Conv.110/07;000060;T
+brl_gnre_rev_brk_000061;1220 - ICMS Material Construção - Recolhimento Antecipado;000061;T
+brl_gnre_rev_brk_000062;1218 - ICMS Material Construção - Apuração Mensal;000062;T
+brl_gnre_rev_brk_000063;ICMS - Polo Textil;000063;T
+brl_gnre_rev_brk_000064;ICMS - Comunicação - Apuração Mensal;000064;T
+brl_gnre_rev_brk_000065;ICMS - Comunicação - Operação;000065;T
+brl_gnre_rev_brk_000066;Taxa Cooperação e Defesa da Orizicultura - CDO - IRGA - Por Operação;000066;T
+brl_gnre_rev_brk_000067;Receita de Honorários Advocatícios - PGE RS;000067;T
+brl_gnre_rev_brk_000068;Receitas Eventuais;000068;T
+brl_gnre_rev_brk_000069;ICMS ST Complemento;000069;T
+brl_gnre_rev_brk_000070;Ressarcimento Convênio GNRE 01/2019;000070;T
+brl_gnre_rev_brk_000071;1610 - ICMS Complementar Combustivel;000071;T
+brl_gnre_rev_brk_000072;ICMS - Normal;000072;T
+brl_gnre_rev_brk_000073;ICMS - Subst. pelas Saidas para este Estado;000073;T
+brl_gnre_rev_brk_000074;ICMS - Recolhimento Especial;000074;T
+brl_gnre_rev_brk_000075;ICMS - Consumidor Final ou Contribuinte não Inscrito PE - Lei Nº 12.431/2003;000075;T
+brl_gnre_rev_brk_000076;ICMS - Antecipação-Operações Internas;000076;T
+brl_gnre_rev_brk_000077;FECOEP - ICMS Antecipado;000077;T
+brl_gnre_rev_brk_000078;FECOEP - ICMS Apuração Normal;000078;T
+brl_gnre_rev_brk_000079;FECOEP - ICMS DIFAL (EC87/2015) - Entrada em Alagoas - Operação;000079;T
+brl_gnre_rev_brk_000080;FECOEP - Importação - Operação;000080;T
+brl_gnre_rev_brk_000081;FECOEP - ICMS ST - Apuração;000081;T
+brl_gnre_rev_brk_000082;FECOEP - ICMS ST - Operação Interestadual;000082;T
+brl_gnre_rev_brk_000083;FECOEP - ICMS ST - Operação Interna;000083;T
+brl_gnre_rev_brk_000084;FECOEP - Outros/Demais Casos - Operação;000084;T
+brl_gnre_rev_brk_000085;ICMS Transporte - por Apuração;000085;T
+brl_gnre_rev_brk_000086;ICMS Transporte - por Operação;000086;T
+brl_gnre_rev_brk_000087;ICMS - Regime de Estimativa;000087;T
+brl_gnre_rev_brk_000088;ICMS - Petróleo;000088;T
+brl_gnre_rev_brk_000089;ICMS - Outros;000089;T
+brl_gnre_rev_brk_000090;ICMS - Feiras e Eventos;000090;T
+brl_gnre_rev_brk_000091;ICMS - Outros Serviços de Comunicação;000091;T
+brl_gnre_rev_brk_000092;ICMS - Ativo Fixo ou Material Destinado a Consumo;000092;T
+brl_gnre_rev_brk_000093;ICMS - Energia Elétrica por Operação;000093;T
+brl_gnre_rev_brk_000094;10430 - Utilizado para Recolhimento de Imposto Retido por Substituição Tributária Devido por Distribuidor ou Atacadista Detentor de Regime Especial;000094;T
+brl_gnre_rev_brk_000095;10448 - Situações Excepcionais com Exigência de TTD;000095;T
+brl_gnre_rev_brk_000096;10502 - Recolhimento da Complementação da Diferença do ICMS Substituição Tributário Retido;000096;T
+brl_gnre_rev_brk_000097;FECOEP - ICMS DIFAL (EC87/2015) - Entrada em Alagoas - Apuração;000097;T
+brl_gnre_rev_brk_000098;FECOEP - Importação - Apuração;000098;T
+brl_gnre_rev_brk_000099;FECOEP - Outros/Demais Casos - Apuração;000099;T
+brl_gnre_rev_brk_000100;3514 - ICMS TRANSP CARGAS-POR OPERAÇÃO (SEM IE);000100;T
+brl_gnre_rev_brk_000101;1512 - ICMS NORMAL-POR OPERAÇÃO (COM IE);000101;T
+brl_gnre_rev_brk_000102;2810 - ICMS SUBSTITUIÇÃO TRIBUT-APURAÇÃO MENSAL;000102;T
+brl_gnre_rev_brk_000103;1610 - ICMS COMPLEMENTAR COMBUST-APURAÇÃO MENSAL;000103;T
+brl_gnre_rev_brk_000104;1414- ICMS comercio importação (ICMS IMPORTAÇÃO);000104;T
+brl_gnre_rev_brk_000105;1538 - ICMS SUBSTITUIÇÃO TRIBUT-POR OPERAÇÃO (SEM IE);000105;T
+brl_gnre_rev_brk_000106;2816 - ICMS SUBSTITUIÇÃO TRIBUT-POR OPERAÇÃO (COM IE);000106;T
+brl_gnre_rev_brk_000107;1611 - ICMS COMPLEMENTAR COMBUST-POR OPERAÇÃO (COM IE);000107;T
+brl_gnre_rev_brk_000108;9889 - FUNDO COMBATE POBREZA ST/NORMAL-APURAÇÃO MENSAL;000108;T
+brl_gnre_rev_brk_000109;6668 -ICMS DIFAL EC 87/15 -POR OPERAÇÃO (COM IE);000109;T
+brl_gnre_rev_brk_000110;9878 -FUNDO COMBATE POBREZA EC/87/15 -POR OPERAÇÃO (COM IE);000110;T
+brl_gnre_rev_brk_000111;1601- ICMS COMPLEMENTAR COMBUST- POR OPERAÇÃO (SEM IE);000111;T
+brl_gnre_rev_brk_000112;9886-FUNDO COMBATE POBREZA ST/NORMAL - POR OPERAÇÃO (COM IE);000112;T
+brl_gnre_rev_brk_000113;9894 - FUNDO COMBATE POBREZA - IMPORTAÇÃO;000113;T
